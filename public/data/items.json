@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Banana Chips",
+    "description": "Crispy and salty banana chips made from fresh raw bananas, ideal for snacking.",
+    "price": 120,
+    "unit": "250g",
+    "image": "https://plus.unsplash.com/premium_photo-1663854478810-26b620ade38a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Snacks",
+    "link": "https://www.amazon.in/Naturalz-Kerala-Banana-Chips-Coconut/dp/B08GSRW7QS/ref=sr_1_7?dib=eyJ2IjoiMSJ9._VfocNZu3TSpiLrriciwFvfWtKB6cD9jzAqD-eswXJ9ki3mOwYp3J-mvyM3pUqxCtVH5snl9m5UoNOsYd2m0x_CXXQCkWlA7WQFMl9lNzDRg5p5Px7lDmPJaYYX3JkfKC7ccG_a0-UbckmyoRikRORSItdtngQ_RcYhUKwzsUNF7nUrnt-nvvcGsNh5JmK2dBPquSP7hRJ0E-zgv7J1MWLk21ozgjbqy3SM7ZrS8LoEctj4WyeIdbxH7dzb4uFTk8WGqXU912DzrPcxUhBi3Zangi7rA-f5lpiHIOMT6D10.NOHSbybDPXmEstUKLbDqVd0RUcPHiNMzTGIIyMlHFtM&dib_tag=se&keywords=banana%2Bchips&qid=1754676518&s=grocery&sr=1-7&th=1"
+  },
+  {
+    "id": 2,
+    "name": "Tapioca Chips",
+    "description": "Deliciously crunchy tapioca chips seasoned with traditional spices.",
+    "price": 110,
+    "unit": "250g",
+    "image": "/images/tapioca-chips.jpg",
+    "category": "Snacks",
+    "link": ""
+  },
+  {
+    "id": 3,
+    "name": "Kashmiri Chilli Powder",
+    "description": "Mild and colorful Kashmiri chilli powder perfect for rich color and mild heat.",
+    "price": 85,
+    "unit": "100g",
+    "image": "https://images.unsplash.com/photo-1607215928867-f4d927e310ee?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "category": "Spices",
+    "link": "https://www.amazon.in/Forest-Kashmiri-Chilli-Powder-Authentic/dp/B093QDC3MN/ref=sr_1_14?crid=370CHIMELV8WW&dib=eyJ2IjoiMSJ9.qlgcl0VwR_grApizD5Rm3QGXlRJ35O0UnCPsHyOUNWweCJvhR-S2HVo8EesrbzN9nOaV8jBtNWZfbbRXMAH91_mGh9_MhqbH0mfpGg3s3x487pT2nmz3i2P0IczXkd9DLpRVeRLldAoRcF2Y6uyLg6AU2YnQfOQuYkkVUR4btRMxUeXdIpPoXOFMBE2nfL_EYpED7fFX8sO_DqUlkwWQTBy9S4a4QDP_0kDR8Hc82huW4Ap3PsH_0qtHyKsOGTyCBpIAHuhr-RNV9bnsuPMJYgRrtCXD3OoT9QpuhoIA6ZE.xPTtlehVn62-tl9igDZLQfFeq28YMIEfHrWGbeSQOEQ&dib_tag=se&keywords=chili%2Bpowder%2Bkashmiri&qid=1754676004&sprefix=%2Caps%2C392&sr=8-14&th=1"
+  },
+  {
+    "id": 4,
+    "name": "Peri Peri Chilli Powder",
+    "description": "Hot and spicy peri peri chilli powder to add bold flavor to your dishes.",
+    "price": 95,
+    "unit": "100g",
+    "image": "/images/peri-peri-chilli.jpg",
+    "category": "Spices",
+    "link": "https://www.amazon.in/dp/B0CJ9F5Y7W"
+  },
+  {
+    "id": 5,
+    "name": "Turmeric Powder",
+    "description": "Pure turmeric powder with high curcumin content, ideal for cooking and health.",
+    "price": 60,
+    "unit": "100g",
+    "image": "/images/turmeric.jpg",
+    "category": "Spices",
+    "link": "https://www.amazon.in/dp/B07N3B59H8"
+  }
+]
